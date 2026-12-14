@@ -1,3 +1,4 @@
+/*Increase value of x by 5*/
 #include<stdio.h>
 int change(int *a);
 int main()
@@ -9,5 +10,5 @@ int main()
     return 0;
 }
 int change(int *a) {
-    *a=25;
+    *a=*a+5;
 }￼Enter
