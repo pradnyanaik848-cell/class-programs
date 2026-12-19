@@ -5,8 +5,9 @@ int main()
   float b=5.45;
   void *ptr;
   ptr=&a;
-  ptr=&b;
+  
   printf("%d", *(int *)ptr);
-  printf("%d", *(float *)ptr);
+  ptr=&b;
+  printf("%f", *(float *)ptr);
   return 0;
 }
